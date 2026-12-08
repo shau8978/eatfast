@@ -1,61 +1,118 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#176b45"><title>EatFast — Fresh Food. Fast Delivery.</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176b45">
+<title>EatFast — Fresh Food. Fast Delivery.</title>
 <style>
-:root{--green:#176b45;--green2:#21865a;--ink:#18251e;--muted:#718078;--cream:#f7f8f3;--line:#e7ece6;--white:#fff;--shadow:0 12px 34px #183d2410}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}button{cursor:pointer}.top{background:#123e2c;color:#eaf5ec;text-align:center;padding:8px 14px;font-size:12px;letter-spacing:.2px}.nav{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.navin{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;gap:22px}.logo{font-size:25px;font-weight:900;letter-spacing:-1.3px;color:var(--green);white-space:nowrap}.logo span{color:#f0a83a}.location{font-size:12px;color:var(--muted);line-height:1.25}.location b{display:block;color:var(--ink);font-size:13px}.search{flex:1;position:relative}.search input{width:100%;border:1px solid var(--line);background:#f7f9f6;border-radius:13px;padding:13px 16px 13px 42px;outline:none}.search:before{content:"⌕";position:absolute;left:15px;top:7px;font-size:25px;color:var(--muted)}.navbtn{border:1px solid var(--line);background:white;border-radius:12px;padding:10px 14px;font-weight:700;color:var(--ink)}.cartbtn{background:var(--green);color:white;border:0;border-radius:12px;padding:11px 16px;font-weight:800}.wrap{max-width:1180px;margin:auto;padding:25px 22px 70px}.hero{background:linear-gradient(115deg,#e5f2e7,#f6f5e8 65%,#fcebd1);border-radius:25px;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;min-height:300px;align-items:center;padding:38px 44px;position:relative}.eyebrow{color:var(--green);font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-2.5px;margin:12px 0}.hero p{color:#596b5f;max-width:430px;margin:0 0 23px}.primary{background:var(--green);color:white;border:0;border-radius:12px;padding:13px 19px;font-weight:800}.heroart{font-size:130px;text-align:center;filter:drop-shadow(0 18px 14px #315b2620)}.benefits{display:flex;gap:20px;flex-wrap:wrap;margin:20px 2px;color:#607067;font-size:12px;font-weight:650}.benefits span{display:flex;align-items:center;gap:7px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:34px 0 16px}.sectionhead h2{margin:0;font-size:24px;letter-spacing:-.7px}.sectionhead p{margin:3px 0 0;color:var(--muted);font-size:13px}.categories{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.cat{background:white;border:1px solid var(--line);border-radius:16px;padding:15px 8px;text-align:center;transition:.2s}.cat:hover,.cat.active{border-color:#8ab99b;transform:translateY(-2px);box-shadow:var(--shadow)}.cat .emoji{font-size:29px;display:block;margin-bottom:7px}.cat b{font-size:12px}.toolbar{display:flex;align-items:center;gap:10px}.toolbar select{border:1px solid var(--line);border-radius:10px;padding:9px;background:white;color:var(--ink)}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;position:relative;transition:.2s}.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.photo{height:155px;display:grid;place-items:center;background:linear-gradient(145deg,#f5f7ef,#eef4e9);font-size:76px;position:relative}.tag{position:absolute;top:11px;left:11px;background:#e5f4e9;color:var(--green);font-size:10px;font-weight:850;padding:5px 8px;border-radius:20px}.heart{position:absolute;right:10px;top:9px;border:0;background:#ffffffd9;border-radius:50%;width:31px;height:31px;font-size:17px}.pinfo{padding:13px}.pname{font-weight:800}.pdesc{font-size:12px;color:var(--muted);margin:3px 0 12px}.pfoot{display:flex;align-items:center;justify-content:space-between}.price{font-weight:900}.price small{color:#9aa49d;font-weight:500;text-decoration:line-through;margin-left:5px}.add{background:#e8f4eb;color:var(--green);border:1px solid #d5e9da;border-radius:9px;padding:8px 13px;font-weight:850}.add:hover{background:var(--green);color:white}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted);background:white;border-radius:16px}.footer{background:#123e2c;color:#d7e8dc;padding:30px 22px}.footerin{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer b{color:white}.drawerbg{position:fixed;inset:0;background:#10231866;z-index:10;display:none}.drawerbg.show{display:block}.drawer{position:absolute;right:0;top:0;height:100%;width:min(430px,100%);background:white;padding:22px;display:flex;flex-direction:column;box-shadow:-15px 0 50px #0002}.dhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.dhead h2{margin:0}.close{border:0;background:#f1f4f1;border-radius:9px;padding:7px 11px}.cartitems{overflow:auto;flex:1}.cartrow{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.cartemoji{font-size:33px;background:#f3f6ef;border-radius:10px;padding:8px}.cartrow .grow{flex:1}.cartrow b{display:block}.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--line);background:white;border-radius:7px;width:27px;height:27px}.total{border-top:1px solid var(--line);padding-top:15px}.totalline{display:flex;justify-content:space-between;margin:7px 0}.checkout{width:100%;margin-top:12px;padding:14px}.modalbg{position:fixed;inset:0;background:#10231877;z-index:20;display:none;place-items:center;padding:16px}.modalbg.show{display:grid}.modal{background:white;border-radius:18px;padding:24px;max-width:440px;width:100%;box-shadow:var(--shadow)}.modal h2{margin-top:0}.modal input,.modal textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;margin:6px 0 12px}.note{font-size:12px;color:var(--muted)}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#163e2c;color:white;padding:11px 17px;border-radius:12px;z-index:30;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:850px){.categories{grid-template-columns:repeat(4,1fr)}.products{grid-template-columns:repeat(3,1fr)}.location{display:none}.hero{padding:30px}.heroart{font-size:100px}}@media(max-width:600px){.navin{padding:12px;gap:10px;flex-wrap:wrap}.logo{font-size:22px}.search{order:3;flex-basis:100%}.navbtn{display:none}.wrap{padding:16px 13px 50px}.hero{grid-template-columns:1fr;padding:25px 22px;min-height:0}.hero h1{font-size:39px}.heroart{font-size:72px;margin-top:10px}.benefits{gap:10px}.categories{gap:8px}.cat{padding:11px 3px}.cat .emoji{font-size:24px}.cat b{font-size:10px}.products{grid-template-columns:repeat(2,1fr);gap:10px}.photo{height:120px;font-size:59px}.pinfo{padding:10px}.pname{font-size:13px}.pdesc{font-size:11px}.sectionhead{align-items:start;gap:10px}.sectionhead h2{font-size:21px}.toolbar select{max-width:112px}.footerin{display:block}.footerin div{margin:8px 0}}
-</style></head>
+:root{--green:#176b45;--green2:#21865a;--ink:#18251e;--muted:#718078;--cream:#f7f8f3;--line:#e4e9e3;--white:#fff;--shadow:0 12px 34px #163b2512}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}button{cursor:pointer;border:0}.top{background:#e7f2e9;text-align:center;padding:8px 14px;font-size:12px;color:#286347}.nav{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.navin{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;gap:20px}.logo{font-weight:900;font-size:24px;letter-spacing:-1px;color:var(--green);white-space:nowrap}.logo span{color:#e3a34d}.location{font-size:12px;color:var(--muted);min-width:125px}.location b{display:block;color:var(--ink);font-size:13px}.search{flex:1;min-width:80px;border:1px solid var(--line);border-radius:12px;padding:12px 15px;background:#f8faf7;outline:none}.search:focus,input:focus{border-color:var(--green);box-shadow:0 0 0 3px #176b4518}.btn{border-radius:11px;padding:11px 16px;font-weight:700}.btn-primary{background:var(--green);color:white}.btn-light{background:#edf4ee;color:var(--green)}.hero{max-width:1160px;margin:26px auto 18px;padding:48px 42px;border-radius:24px;background:linear-gradient(110deg,#e6f2e7,#fff1d9);display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--green)}h1{font-size:clamp(34px,5vw,54px);line-height:1.05;letter-spacing:-2px;margin:12px 0}.hero p{color:#65746a;max-width:440px}.hero-art{font-size:100px;filter:drop-shadow(0 14px 15px #263d201b)}.wrap{max-width:1160px;margin:30px auto;padding:0 22px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:28px 0 16px}.sectionhead h2{margin:0;font-size:23px;letter-spacing:-.6px}.sectionhead p{margin:3px 0;color:var(--muted);font-size:13px}.categories{display:flex;gap:10px;overflow:auto;padding:2px 0 12px}.cat{background:white;border:1px solid var(--line);border-radius:13px;padding:12px 17px;white-space:nowrap;font-weight:650}.cat.active{background:#e5f2e8;border-color:#b9d7c1;color:var(--green)}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:white;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 4px 16px #163b2508}.product .pic{height:145px;background:#f2f5ef;display:grid;place-items:center;font-size:66px}.product .info{padding:14px}.product h3{font-size:15px;margin:0 0 4px}.product small{color:var(--muted)}.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:13px}.price{font-weight:850}.add{width:34px;height:34px;border-radius:10px;background:#e8f3ea;color:var(--green);font-size:21px;font-weight:700}.empty{color:var(--muted);padding:25px;text-align:center}.footer{margin-top:55px;background:#173c2a;color:#eaf4ed;padding:35px 22px}.footerin{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.muted{color:var(--muted)}.overlay{position:fixed;inset:0;background:#10221888;z-index:20;display:none;align-items:center;justify-content:center;padding:18px}.overlay.show{display:flex}.modal{background:white;width:min(100%,440px);border-radius:22px;padding:25px;box-shadow:0 24px 80px #0003;position:relative;max-height:90vh;overflow:auto}.close{position:absolute;right:16px;top:13px;background:#f1f4f0;border-radius:50%;width:34px;height:34px;font-size:20px}.modal h2{margin:3px 0 5px;font-size:25px}.modal p{color:var(--muted);margin:0 0 18px;font-size:13px}.field{display:block;margin:13px 0}.field span{display:block;font-size:12px;font-weight:750;margin-bottom:6px}.field input{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;outline:none}.wide{width:100%;margin-top:10px}.switch{text-align:center;margin-top:16px;font-size:13px}.link{color:var(--green);font-weight:750;background:none;padding:0}.message{font-size:13px;margin-top:12px;min-height:20px;color:var(--green)}.cartbadge{display:inline-grid;place-items:center;background:#e7f2e9;color:var(--green);border-radius:20px;min-width:20px;height:20px;padding:0 5px;font-size:11px}.cartpanel{position:fixed;right:18px;bottom:18px;z-index:8;background:white;border:1px solid var(--line);border-radius:16px;padding:14px 17px;box-shadow:var(--shadow);display:flex;align-items:center;gap:14px}.userlabel{font-size:12px;color:var(--muted);max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:800px){.products{grid-template-columns:repeat(2,1fr)}.hero{margin:18px 14px;padding:30px 24px}.hero-art{font-size:70px}.navin{gap:10px;padding:12px}.location{display:none}.search{max-width:none}.wrap{padding:0 14px}}
+@media(max-width:460px){.logo{font-size:20px}.navin{flex-wrap:wrap}.search{order:3;flex-basis:100%}.hero-art{display:none}.products{gap:10px}.product .pic{height:110px;font-size:52px}.product .info{padding:11px}}
+</style>
+</head>
 <body>
 <div class="top">🌿 Fresh picks, fair prices — delivered to your door</div>
-<header class="nav"><div class="navin"><div class="logo">eat<span>fast</span>.</div><div class="location">DELIVERING TO<b>Choose your location ⌄</b></div><div class="search"><input id="search" placeholder="Search fruits, milk, snacks and more…" autocomplete="off"></div><button class="navbtn" onclick="toast('Your account features will be enabled in the next setup phase.')">Sign in</button><button class="cartbtn" onclick="openCart()">🛒 Cart <span id="cartcount">0</span></button></div></header>
+<header class="nav"><div class="navin">
+  <div class="logo">eat<span>fast.</span></div>
+  <div class="location">DELIVERING TO<b>Choose your location</b></div>
+  <input class="search" id="search" placeholder="Search fruits, milk, snacks and more…" aria-label="Search products">
+  <button class="btn btn-light" id="accountBtn">Sign in</button>
+  <button class="btn btn-primary" id="cartBtn">Cart <span class="cartbadge" id="cartCount">0</span></button>
+</div></header>
+<section class="hero"><div><div class="eyebrow">GOOD FOOD, GOOD MOOD</div><h1>Fresh food.<br>Fast delivery.</h1><p>Your everyday groceries, carefully selected and brought straight to your doorstep.</p><button class="btn btn-primary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop fresh picks</button></div><div class="hero-art">🥑 🥬 🍓</div></section>
 <main class="wrap">
-<section class="hero"><div><div class="eyebrow">Good food, good mood</div><h1>Fresh food.<br>Fast delivery.</h1><p>Your everyday groceries, handpicked for freshness and brought straight to your doorstep.</p><button class="primary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop fresh picks →</button></div><div class="heroart">🥑 🥬 🍓</div></section>
-<div class="benefits"><span>✓ Carefully selected</span><span>⚡ Quick delivery</span><span>♻ Less waste, more freshness</span><span>♡ Made for everyday</span></div>
-<section><div class="sectionhead"><div><h2>Shop by category</h2><p>Find exactly what you need</p></div></div><div class="categories" id="categories"></div></section>
-<section id="shop"><div class="sectionhead"><div><h2>Fresh picks for you</h2><p id="resultlabel">Everyday favourites, all in one place</p></div><div class="toolbar"><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A–Z</option></select></div></div><div class="products" id="products"></div></section>
+  <div class="sectionhead"><div><h2>Shop by category</h2><p>Find exactly what you need</p></div></div>
+  <div class="categories" id="categories"></div>
+  <section id="shop"><div class="sectionhead"><div><h2>Fresh picks for you</h2><p id="resultLabel">Everyday favourites, all in one place</p></div></div><div class="products" id="products"></div></section>
 </main>
-<footer class="footer"><div class="footerin"><div><div class="logo" style="color:white">eat<span>fast</span>.</div><div>Fresh Food. Fast Delivery.</div></div><div><b>EatFast</b><br>Food-first shopping for everyday life.</div><div class="note" style="color:#c3d8ca">Demo storefront · Online payments and delivery service are not yet connected.</div></div></footer>
-<div class="drawerbg" id="drawerbg" onclick="if(event.target===this)closeCart()"><aside class="drawer"><div class="dhead"><h2>Your cart <span id="cartcount2"></span></h2><button class="close" onclick="closeCart()">✕</button></div><div class="cartitems" id="cartitems"></div><div class="total" id="carttotal"></div></aside></div>
-<div class="modalbg" id="checkoutbg"><div class="modal"><div class="dhead"><h2>Delivery details</h2><button class="close" onclick="closeCheckout()">✕</button></div><p class="note">Enter your details to prepare your order. This demo does not submit a real order or collect payment.</p><label>Your name</label><input id="cname" placeholder="Full name"><label>Mobile number</label><input id="cphone" placeholder="10-digit mobile number" inputmode="numeric"><label>Delivery address</label><textarea id="caddress" rows="3" placeholder="House / street / area / PIN code"></textarea><button class="primary checkout" onclick="placeDemoOrder()">Review demo order</button></div></div>
-<div class="toast" id="toast"></div>
-<script>
-const categories=[["All","✨"],["Fruits & Veg","🥑"],["Dairy & Eggs","🥛"],["Bakery","🥐"],["Meat & Seafood","🐟"],["Packaged Food","🥫"],["Beverages","🧃"],["Frozen Food","🧊"],["Healthy Food","🥗"]];
-const products=[
-{id:1,name:"Alphonso Mangoes",desc:"Sweet, juicy · 1 kg",price:249,old:299,cat:"Fruits & Veg",emoji:"🥭",tag:"Bestseller"},
-{id:2,name:"Fresh Strawberries",desc:"Farm fresh · 200 g",price:119,old:149,cat:"Fruits & Veg",emoji:"🍓",tag:"Fresh"},
-{id:3,name:"Avocado",desc:"Creamy & ripe · 2 pcs",price:139,old:169,cat:"Fruits & Veg",emoji:"🥑",tag:""},
-{id:4,name:"Baby Spinach",desc:"Washed greens · 200 g",price:49,old:59,cat:"Fruits & Veg",emoji:"🥬",tag:""},
-{id:5,name:"Farm Fresh Milk",desc:"Pasteurised · 1 litre",price:60,old:66,cat:"Dairy & Eggs",emoji:"🥛",tag:"Daily essential"},
-{id:6,name:"Greek Yogurt",desc:"Natural · 400 g",price:125,old:149,cat:"Dairy & Eggs",emoji:"🥣",tag:""},
-{id:7,name:"Free Range Eggs",desc:"Pack of 6",price:78,old:89,cat:"Dairy & Eggs",emoji:"🥚",tag:""},
-{id:8,name:"Butter Croissants",desc:"Freshly baked · 2 pcs",price:99,old:119,cat:"Bakery",emoji:"🥐",tag:"Fresh"},
-{id:9,name:"Sourdough Bread",desc:"Artisan loaf · 400 g",price:149,old:169,cat:"Bakery",emoji:"🍞",tag:""},
-{id:10,name:"Paneer",desc:"Soft & fresh · 200 g",price:89,old:99,cat:"Dairy & Eggs",emoji:"🧀",tag:""},
-{id:11,name:"Roasted Almonds",desc:"Unsalted · 200 g",price:199,old:229,cat:"Healthy Food",emoji:"🥜",tag:""},
-{id:12,name:"Orange Juice",desc:"No added sugar · 1 litre",price:110,old:130,cat:"Beverages",emoji:"🍊",tag:""},
-{id:13,name:"Dark Chocolate",desc:"70% cocoa · 100 g",price:145,old:165,cat:"Packaged Food",emoji:"🍫",tag:""},
-{id:14,name:"Frozen Blueberries",desc:"IQF · 250 g",price:220,old:249,cat:"Frozen Food",emoji:"🫐",tag:""},
-{id:15,name:"Fresh Salmon",desc:"Boneless fillet · 250 g",price:399,old:449,cat:"Meat & Seafood",emoji:"🐟",tag:""},
-{id:16,name:"Cherry Tomatoes",desc:"Sweet & vibrant · 250 g",price:69,old:79,cat:"Fruits & Veg",emoji:"🍅",tag:""}
+<footer class="footer"><div class="footerin"><div><div class="logo" style="color:white">eat<span>fast.</span></div><p>Fresh food. Fast delivery.</p></div><div>EatFast demo storefront<br><small>Online payments and delivery service are not yet connected.</small></div></div></footer>
+<div class="cartpanel"><div><b>🛒 Your cart</b><div class="muted" id="cartSummary">0 items · ₹0</div></div><button class="btn btn-primary" id="viewCart">View cart</button></div>
+<div class="overlay" id="authOverlay"><div class="modal">
+  <button class="close" id="closeAuth" aria-label="Close">×</button>
+  <div class="logo" style="font-size:21px">eat<span>fast.</span></div>
+  <h2 id="authTitle">Welcome back</h2><p id="authSubtitle">Sign in to your EatFast account.</p>
+  <form id="authForm">
+    <label class="field" id="nameField" hidden><span>Full name</span><input id="fullName" autocomplete="name" placeholder="Your name"></label>
+    <label class="field"><span>Email address</span><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+    <label class="field" id="passwordField"><span>Password</span><input id="password" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></label>
+    <button class="btn btn-primary wide" id="submitAuth" type="submit">Sign in</button>
+  </form>
+  <button class="btn btn-light wide" id="googleBtn" type="button">Continue with Google</button>
+  <div class="switch"><span id="switchText">New to EatFast?</span> <button class="link" id="switchMode">Create account</button></div>
+  <div class="switch"><button class="link" id="forgotBtn">Forgot password?</button></div>
+  <div class="message" id="authMessage" role="status"></div>
+</div></div>
+<div class="overlay" id="cartOverlay"><div class="modal"><button class="close" id="closeCart">×</button><h2>Your cart</h2><p>Review items you've added.</p><div id="cartItems"></div><div class="price-row"><b>Total</b><b id="cartTotal">₹0</b></div><p style="margin-top:12px">Checkout and online payments are not connected in this starter version.</p></div></div>
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+/* 1. Paste your Supabase Project URL and the eatfast publishable key below.
+   The publishable key is designed for browser use. NEVER put a secret/service_role key here. */
+const SUPABASE_URL = 'https://pxubqshdapydkdnxlcao.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'PASTE_YOUR_EATFAST_PUBLISHABLE_KEY_HERE';
+const supabaseReady = SUPABASE_PUBLISHABLE_KEY.startsWith('sb_publishable_');
+const supabase = supabaseReady ? createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY) : null;
+
+const products = [
+ {id:1,name:'Farm Fresh Apples',category:'Fruits & Veg',price:160,unit:'1 kg',emoji:'🍎'},
+ {id:2,name:'Sweet Bananas',category:'Fruits & Veg',price:60,unit:'6 pieces',emoji:'🍌'},
+ {id:3,name:'Fresh Avocado',category:'Fruits & Veg',price:90,unit:'1 piece',emoji:'🥑'},
+ {id:4,name:'Organic Spinach',category:'Fruits & Veg',price:35,unit:'1 bunch',emoji:'🥬'},
+ {id:5,name:'Full Cream Milk',category:'Dairy & Eggs',price:68,unit:'1 litre',emoji:'🥛'},
+ {id:6,name:'Farm Eggs',category:'Dairy & Eggs',price:90,unit:'6 pieces',emoji:'🥚'},
+ {id:7,name:'Butter Croissant',category:'Bakery',price:75,unit:'2 pieces',emoji:'🥐'},
+ {id:8,name:'Whole Wheat Bread',category:'Bakery',price:55,unit:'1 loaf',emoji:'🍞'},
+ {id:9,name:'Paneer',category:'Meat & Seafood',price:110,unit:'200 g',emoji:'🧀'},
+ {id:10,name:'Potato Chips',category:'Packaged Food',price:30,unit:'1 pack',emoji:'🥔'},
+ {id:11,name:'Orange Juice',category:'Beverages',price:85,unit:'1 litre',emoji:'🧃'},
+ {id:12,name:'Almonds',category:'Snacks',price:140,unit:'200 g',emoji:'🥜'}
 ];
-let active="All",cart=JSON.parse(localStorage.getItem("eatfast-cart")||"{}"),wish=JSON.parse(localStorage.getItem("eatfast-wish")||"[]");
-const money=n=>"₹"+n.toFixed(0);
-function renderCats(){document.getElementById("categories").innerHTML=categories.map(([n,e])=>`<button class="cat ${active===n?"active":""}" onclick="setCat('${n}')"><span class="emoji">${e}</span><b>${n}</b></button>`).join("")}
-function renderProducts(){let q=document.getElementById("search").value.toLowerCase(),list=products.filter(p=>(active==="All"||p.cat===active)&&(`${p.name} ${p.desc} ${p.cat}`).toLowerCase().includes(q));let s=document.getElementById("sort").value;if(s==="low")list.sort((a,b)=>a.price-b.price);if(s==="high")list.sort((a,b)=>b.price-a.price);if(s==="az")list.sort((a,b)=>a.name.localeCompare(b.name));document.getElementById("resultlabel").textContent=`${list.length} products${q?' matching “'+q+'”':''}`;document.getElementById("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="photo"><span>${p.emoji}</span>${p.tag?`<span class="tag">${p.tag}</span>`:""}<button class="heart" aria-label="Toggle wishlist" onclick="toggleWish(${p.id})">${wish.includes(p.id)?"♥":"♡"}</button></div><div class="pinfo"><div class="pname">${p.name}</div><div class="pdesc">${p.desc}</div><div class="pfoot"><div class="price">${money(p.price)} <small>${money(p.old)}</small></div><button class="add" onclick="addCart(${p.id})">${cart[p.id]?"Add more +":"＋ Add"}</button></div></div></article>`).join(""):`<div class="empty">No products found. Try another search or category.</div>`}
-function setCat(n){active=n;renderCats();renderProducts()}
-function save(){localStorage.setItem("eatfast-cart",JSON.stringify(cart));localStorage.setItem("eatfast-wish",JSON.stringify(wish));updateCount();renderProducts()}
-function addCart(id){cart[id]=(cart[id]||0)+1;save();toast("Added to your cart")}
-function toggleWish(id){wish=wish.includes(id)?wish.filter(x=>x!==id):[...wish,id];save();toast(wish.includes(id)?"Saved to wishlist":"Removed from wishlist")}
-function updateCount(){let n=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById("cartcount").textContent=n;document.getElementById("cartcount2").textContent=`(${n})`}
-function openCart(){document.getElementById("drawerbg").classList.add("show");renderCart()}function closeCart(){document.getElementById("drawerbg").classList.remove("show")}
-function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];save();renderCart()}
-function renderCart(){let items=products.filter(p=>cart[p.id]);document.getElementById("cartitems").innerHTML=items.length?items.map(p=>`<div class="cartrow"><div class="cartemoji">${p.emoji}</div><div class="grow"><b>${p.name}</b><span class="note">${money(p.price)} each</span></div><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><b>${cart[p.id]}</b><button onclick="changeQty(${p.id},1)">+</button></div></div>`).join(""):`<div class="empty" style="margin-top:20px">Your cart is empty.<br>Let's find something fresh!</div>`;let subtotal=items.reduce((s,p)=>s+p.price*cart[p.id],0),delivery=subtotal===0||subtotal>=499?0:35;document.getElementById("carttotal").innerHTML=`<div class="totalline"><span>Subtotal</span><b>${money(subtotal)}</b></div><div class="totalline"><span>Delivery fee</span><b>${delivery?money(delivery):"FREE"}</b></div><div class="totalline" style="font-size:18px"><b>Total</b><b>${money(subtotal+delivery)}</b></div><div class="note">Free delivery on orders of ₹499 or more.</div><button class="primary checkout" ${!items.length?"disabled":""} onclick="openCheckout()">Continue to checkout →</button>`}
-function openCheckout(){if(!Object.keys(cart).length)return;closeCart();document.getElementById("checkoutbg").classList.add("show")}function closeCheckout(){document.getElementById("checkoutbg").classList.remove("show")}
-function placeDemoOrder(){let name=document.getElementById("cname").value.trim(),phone=document.getElementById("cphone").value.trim(),address=document.getElementById("caddress").value.trim();if(!name||!/^[6-9]\d{9}$/.test(phone)||!address){toast("Enter your name, valid 10-digit mobile and address");return}closeCheckout();toast("Details validated. Real checkout will be connected in a later phase.");}
-let toastTimer;function toast(t){let el=document.getElementById("toast");el.textContent=t;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2400)}
-document.getElementById("search").addEventListener("input",renderProducts);document.getElementById("sort").addEventListener("change",renderProducts);
-renderCats();renderProducts();updateCount();
-</script></body></html>
+const categories=['All','Fruits & Veg','Dairy & Eggs','Bakery','Meat & Seafood','Packaged Food','Beverages','Snacks'];
+let activeCategory='All', cart=new Map(), authMode='signin', currentUser=null;
+const $=id=>document.getElementById(id);
+function money(n){return '₹'+n.toLocaleString('en-IN')}
+function renderCategories(){
+ $('categories').innerHTML=categories.map(c=>`<button class="cat ${c===activeCategory?'active':''}" data-cat="${c}">${c}</button>`).join('');
+ document.querySelectorAll('[data-cat]').forEach(b=>b.addEventListener('click',()=>{activeCategory=b.dataset.cat;renderCategories();renderProducts()}));
+}
+function renderProducts(){
+ const q=$('search').value.trim().toLowerCase();
+ const list=products.filter(p=>(activeCategory==='All'||p.category===activeCategory)&&(!q||p.name.toLowerCase().includes(q)||p.category.toLowerCase().includes(q)));
+ $('resultLabel').textContent=`${list.length} product${list.length===1?'':'s'} available`;
+ $('products').innerHTML=list.length?list.map(p=>`<article class="product"><div class="pic">${p.emoji}</div><div class="info"><h3>${p.name}</h3><small>${p.unit} · ${p.category}</small><div class="price-row"><span class="price">${money(p.price)}</span><button class="add" data-add="${p.id}" aria-label="Add ${p.name}">+</button></div></div></article>`).join(''):'<div class="empty">No products found. Try another search.</div>';
+ document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()=>{const id=Number(b.dataset.add);cart.set(id,(cart.get(id)||0)+1);renderCartSummary()}));
+}
+function renderCartSummary(){let count=0,total=0;for(const [id,qty] of cart){count+=qty;total+=products.find(p=>p.id===id).price*qty}$('cartCount').textContent=count;$('cartSummary').textContent=`${count} item${count===1?'':'s'} · ${money(total)}`;}
+function showCart(){let total=0;const rows=[...cart].map(([id,qty])=>{const p=products.find(x=>x.id===id);total+=p.price*qty;return `<div class="price-row" style="padding:10px 0;border-bottom:1px solid var(--line)"><span>${p.emoji} ${p.name} × ${qty}</span><b>${money(p.price*qty)}</b></div>`});$('cartItems').innerHTML=rows.length?rows.join(''):'<div class="empty">Your cart is empty.</div>';$('cartTotal').textContent=money(total);$('cartOverlay').classList.add('show')}
+function openAuth(mode='signin'){$('authOverlay').classList.add('show');setAuthMode(mode);$('authMessage').textContent=''}
+function closeAuth(){$('authOverlay').classList.remove('show')}
+function setAuthMode(mode){authMode=mode;$('authTitle').textContent=mode==='signup'?'Create your account':mode==='reset'?'Reset your password':'Welcome back';$('authSubtitle').textContent=mode==='signup'?'Join EatFast for fresh picks and quick shopping.':mode==='reset'?'We will email you a password reset link.':'Sign in to your EatFast account.';$('nameField').hidden=mode!=='signup';$('passwordField').hidden=mode==='reset';$('password').required=mode!=='reset';$('submitAuth').textContent=mode==='signup'?'Create account':mode==='reset'?'Send reset link':'Sign in';$('switchText').textContent=mode==='signup'?'Already have an account?':'New to EatFast?';$('switchMode').textContent=mode==='signup'?'Sign in':'Create account';$('switchMode').style.display=mode==='reset'?'none':'inline';$('forgotBtn').style.display=mode==='reset'?'none':'inline';}
+function setMessage(msg,error=false){$('authMessage').textContent=msg;$('authMessage').style.color=error?'#b42318':'var(--green)'}
+async function refreshUser(){if(!supabase){$('accountBtn').textContent='Sign in';return}const {data}=await supabase.auth.getSession();currentUser=data.session?.user||null;$('accountBtn').textContent=currentUser?(currentUser.email.split('@')[0]):'Sign in';$('accountBtn').title=currentUser?`Signed in as ${currentUser.email} — click to sign out`:'Sign in';}
+$('accountBtn').addEventListener('click',async()=>{if(!currentUser){openAuth();return}if(confirm(`Sign out ${currentUser.email}?`)){await supabase.auth.signOut();await refreshUser()}});
+$('closeAuth').addEventListener('click',closeAuth);$('authOverlay').addEventListener('click',e=>{if(e.target===$('authOverlay'))closeAuth()});
+$('closeCart').addEventListener('click',()=>$('cartOverlay').classList.remove('show'));$('cartOverlay').addEventListener('click',e=>{if(e.target===$('cartOverlay'))$('cartOverlay').classList.remove('show')});
+$('cartBtn').addEventListener('click',showCart);$('viewCart').addEventListener('click',showCart);$('search').addEventListener('input',renderProducts);
+$('switchMode').addEventListener('click',()=>setAuthMode(authMode==='signup'?'signin':'signup'));$('forgotBtn').addEventListener('click',()=>setAuthMode('reset'));
+$('authForm').addEventListener('submit',async e=>{
+ e.preventDefault();if(!supabaseReady){setMessage('Setup needed: add your sb_publishable_ key in the code before using authentication.',true);return}
+ const email=$('email').value.trim(),password=$('password').value,name=$('fullName').value.trim();$('submitAuth').disabled=true;setMessage('Please wait…');
+ try{
+  if(authMode==='signup'){
+   const {data,error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name}}});if(error)throw error;
+   setMessage(data.session?'Account created and signed in.':'Account created. Check your email to confirm your address.');
+  }else if(authMode==='reset'){
+   const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});if(error)throw error;setMessage('Password reset email sent. Check your inbox.');
+  }else{
+   const {error}=await supabase.auth.signInWithPassword({email,password});if(error)throw error;setMessage('Signed in successfully!');await refreshUser();setTimeout(closeAuth,700);
+  }
+ }catch(err){setMessage(err.message||'Something went wrong. Please try again.',true)}finally{$('submitAuth').disabled=false}
+});
+$('googleBtn').addEventListener('click',async()=>{if(!supabaseReady){setMessage('Add your publishable key first.',true);return}const {error}=await supabase.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});if(error)setMessage(error.message,true)});
+if(supabase){supabase.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;$('accountBtn').textContent=currentUser?currentUser.email.split('@')[0]:'Sign in'});await refreshUser()}
+renderCategories();renderProducts();renderCartSummary();
+</script>
+</body>
+</html>
